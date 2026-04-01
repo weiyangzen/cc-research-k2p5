@@ -1,0 +1,10 @@
+# Ignore everything by default
+/**
+
+# Keep repository policy file
+!/.gitignore
+
+# Keep only research documents tree
+!/Docs/
+!/Docs/research/
+!/Docs/research/**
